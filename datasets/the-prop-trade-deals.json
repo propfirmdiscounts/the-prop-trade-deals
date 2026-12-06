@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13617,
+    "title": "20% Off Your Next Purchase In The December Special",
+    "offer_type": "coupon",
+    "discount_value": "20%",
+    "scope": [
+      "Your Next Purchase"
+    ],
+    "date_published": "2026-12-05",
+    "date_exp": "Limited time",
+    "event": null,
+    "last_verified": "2026-12-05",
+    "post_url": "https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-december-special-20-off-next-purchase/",
+    "prop_firm": "thePropTrade",
+    "prop_firm_slug": "the-prop-trade",
+    "standing_code": "PFD",
+    "standing_discount": "20%",
+    "activation_link": "https://propfirmdiscount.com/go/theproptrade",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/the-prop-trade/"
+  },
+  {
     "deal_id": 13320,
     "title": "30% Off Three Challenges",
     "offer_type": "coupon",

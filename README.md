@@ -1,6 +1,6 @@
 # thePropTrade Discount Code, Deals History & Dataset
 
-As of December 2026, the verified thePropTrade discount code is PFD — 20% OFF, which can be applied on the checkout page anytime. The newest is "30% Off Three Challenges".
+As of December 2026, the verified thePropTrade discount code is PFD — 20% OFF, which can be applied on the checkout page anytime. The newest is "20% Off Your Next Purchase In The December Special".
 
 > thePropTrade has designed a distinctive one step and two-step assessment program to identify and empower skilled traders.
 > After successfully passing the evaluation program,  you are offered to trade on thePropTrader Account with a simulated balance of up to 200,000 USD, with ability to scale up to $5 million.
@@ -11,7 +11,7 @@ As of December 2026, the verified thePropTrade discount code is PFD — 20% OFF,
 - Code: PFD
 - Discount: 20% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-11-20
+- Last deal published: 2026-12-05
 - Trustpilot: [3.5/5 (100 reviews)](https://www.trustpilot.com/review/theproptrade.com)
 - GitHub repository: [thePropTrade Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/the-prop-trade-deals)
 - Activate: [Activate thePropTrade Discount Code](https://propfirmdiscount.com/go/theproptrade)
@@ -19,15 +19,14 @@ As of December 2026, the verified thePropTrade discount code is PFD — 20% OFF,
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [thePropTrade API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest thePropTrade deal: 30% Off Three Challenges
+## Latest thePropTrade deal: 20% Off Your Next Purchase In The December Special
 
-- Published: 2026-11-20
-- Offer ends: 2026-11-30 18:59 (ended)
-- Offer: 30% off
-- Event: Black Friday
-- Scope: 1-Step Classic, 2-Steps Classic And Instant Zero, $5K To $100K
+- Published: 2026-12-05
+- Offer ends: Limited time
+- Offer: 20% off
+- Scope: Your Next Purchase
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [thePropTrade Deal Page](https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-black-friday-30-off-three-challenges/)
+- Deal page: [thePropTrade Deal Page](https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-december-special-20-off-next-purchase/)
 
 ## thePropTrade Discount Code & Deals History FAQ
 
@@ -41,18 +40,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current thePropTrade deal?**
 
-**30% Off Three Challenges** — published 2026-11-20. Offer ends: 2026-11-30 18:59 (ended). The offer is 30% off.
+**20% Off Your Next Purchase In The December Special** — published 2026-12-05. Offer ends: Limited time. The offer is 20% off.
 
 ---
 
 ## thePropTrade Deals History
 
-Total deals tracked: **38**
+Total deals tracked: **39**
 
-### 2026 (30 deals)
+### 2026 (31 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-05 | thePropTrade: 20% Off Your Next Purchase In The December Special | 20% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-december-special-20-off-next-purchase/) |
 | 2026-11-20 | thePropTrade: 30% Off Three Challenges | 30% off | 2026-11-30 18:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-black-friday-30-off-three-challenges/) |
 | 2026-10-27 | thePropTrade: Halloween 20% cut on every programme and account size | 20% off | 2026-10-31 19:59 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-halloween-20-off-all-programmes/) |
 | 2026-10-07 | thePropTrade: 22% Off All Evaluation Accounts | 22% off | 2026-10-25 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-22-off-all-challenges/) |
