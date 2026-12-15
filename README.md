@@ -53,7 +53,7 @@ Total deals tracked: **40**
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
 | 2026-12-11 | thePropTrade: Two Programmes Into January | 25% off | 2027-01-06 | — | [View Deal](https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-25-off-instant-zero-1-step-classic/) |
-| 2026-12-05 | thePropTrade: 20% Off Your Next Purchase In The December Special | 20% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-december-special-20-off-next-purchase/) |
+| 2026-12-05 | thePropTrade: 20% Off Your Next Purchase In The December Special | 20% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-december-special-20-off-next-purchase/) |
 | 2026-11-20 | thePropTrade: 30% Off Three Challenges | 30% off | 2026-11-30 18:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-black-friday-30-off-three-challenges/) |
 | 2026-10-27 | thePropTrade: Halloween 20% cut on every programme and account size | 20% off | 2026-10-31 19:59 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-halloween-20-off-all-programmes/) |
 | 2026-10-07 | thePropTrade: 22% Off All Evaluation Accounts | 22% off | 2026-10-25 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/the-prop-trade/theproptrade-22-off-all-challenges/) |
