@@ -2,9 +2,7 @@
 
 As of December 2026, the verified thePropTrade discount code is PFD — 20% OFF, which can be applied on the checkout page anytime. The newest is "Two Programmes Into January".
 
-> thePropTrade has designed a distinctive one step and two-step assessment program to identify and empower skilled traders.
-> After successfully passing the evaluation program,  you are offered to trade on thePropTrader Account with a simulated balance of up to 200,000 USD, with ability to scale up to $5 million.
-> At thePropTrade, we believe in simplicity, transparency and sustainability when it comes to our products. Our trading objectives are based on sustainable risk management principles and they allow our clients to improve their skills and build healthy trading habits.
+> Dubai-based thePropTrade is profiled here with company information, contact details and trader reviews, then regular fees by account type and size across its Forex and CFD assessments. Instant Zero funded accounts sit beside one-step and two-step Classic evaluations and the PayFlex Edge route, with scaling potential, drawdown, consistency, profit split and payout terms set out per plan so traders can compare instant access against evaluation. Current deals and discount codes are listed on the separate thePropTrade deals page.
 >
 > — thePropTrade, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/theproptrade.com)
 
